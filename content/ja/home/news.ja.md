@@ -13,8 +13,19 @@ date = "2016-04-20T00:00:00"
 weight = 5
 
 +++
-### Schedule
+### 2026
+
+### 2025
+- 2025.12.17-12.19 [Complex Systems Workshop](https://sites.google.com/view/complex-system/)
+- 2025.11.27-11.28 [CBS Retreat](https://cbs.riken.jp/en/lifeatcbs/retreat.html)
+- 2025.10.06-10.10 [ALIFE 2025](https://2025.alife.org/)
+- 2025.10.03-10.06 [Meditation Retreat](https://note.com/ishiki_ken/n/na555da8a73a4)
+- 2025.07.14-07.18 [GECCO 2025, Evolving Self-organisation](https://evolving-self-organisation-workshop.github.io/)
+- 2025.07.10-07.14 [ASSC Sattelite Event on ​Non-Ordinary States of Consciousness](https://www.aliusresearch.org/)
 - 2025.05.27-05.30 [JSAI 2025](https://www.ai-gakkai.or.jp/jsai2025/)   
+- 2025.03.15-03.17 [CPC Spring Camp 2025](https://sites.google.com/view/cpc-spring-camp-2025/home)   
+- 2025.03.13-03.15 [Qualia stracture＆Maemuki MS & CHAIN Workshop](https://brainmind.jnns.org/wt2025/)   
+- 2025.03.10-03.12 [Mechanism of Brain and Mind 2025](https://brainmind.jnns.org/wt2025/)    
 
 ### 2024
 - 2024.12.14-12.15 [Intrinsically Motivated Open-ended Learning NeurIPS 2024 in-person Workshop](https://imol-workshop.github.io/)  
