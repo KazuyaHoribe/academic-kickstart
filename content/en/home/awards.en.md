@@ -16,6 +16,10 @@ weight = 40
 
 ### Award
 ##### Science
+- June, 2026  
+JSAI 40th Anniversary Paper Award, Excellence Award (The Japanese Society for Artificial Intelligence)  
+Mori, R., Harada, K., et al. (incl. Horibe, K.), "[大規模言語モデル時代の社会シミュレーション：「再現」と「理解」の目的別に見る研究動向](https://doi.org/10.1527/tjsai.41-4_AN40-G)", Transactions of JSAI, 41(4)
+
 - April, 2014  
 Best Performance Prize  
 Best performance in Honors Seminar for presentation of "Determination of lifespan by neural activity"

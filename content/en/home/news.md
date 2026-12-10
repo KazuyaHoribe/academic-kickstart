@@ -53,6 +53,14 @@ weight = 5
 ### Schedule
 
 ### 2026
+- 2026.12.14-12.15 [RIKEN CBS Retreat 2026](https://cbs.riken.jp/en/lifeatcbs/retreat.html)
+- 2026.12.04 [第11回人工生命研究会 (11th Artificial Life Research Meeting)](https://www.alife-japan.org/events/the-11th-artificial-life-research-meeting)
+- 2026.10.24-10.25 [Machine Consciousness Conference 2026](https://ishikiken.jp/conference2026/)
+- 2026.09.17-09.18 [BTCC Retreat 2026](https://btcc.riken.jp/)
+- 2026.09.16-09.17 [ALife Workshop Kyoto 2026](https://sites.google.com/view/alife-workshop-kyoto-2026)
+- 2026.06.30-07.03 [ASSC 29](https://theassc.org/assc-29/)
+- 2026.06.08-06.12 [JSAI 2026](https://www.ai-gakkai.or.jp/jsai2026/)
+- 2026.05.13-05.16 [HBES 2026](https://airess.fgses-um6p.ma/hbes2026)
 
 ### 2025
 - 2025.12.17-12.19 [Complex Systems Workshop](https://sites.google.com/view/complex-system/)

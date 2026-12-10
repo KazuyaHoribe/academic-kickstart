@@ -16,6 +16,9 @@ weight = 20
 ### International Conference (Oral)
 
 <ol reversed>
+  <li>Horibe, K., Abe, M., Ezaki, T., Romero, P., and Toyokawa, W., "Memory System, Group Size and Opponents Modulate Social Learning Strategies in Large Language Models", <br><a href="https://airess.fgses-um6p.ma/hbes2026">37th Annual Meeting of the Human Behavior and Evolution Society (HBES 2026)</a>, Rabat, Morocco, May, 2026
+  </li>
+
   <li>Horibe, K. and Yoshida, N., “Acquisition of implicit world models via domain adaptation in homeostatic meta-reinforcement learning”, <br><a href="https://www.bcamath.org/en/news-events/news/bcam-hosted-workshop-theoretical-and-experimental-approaches-goal-directed">Theoretical and Experimental Approaches to Goal-Directed Behavior </a> , Bipain, Oct., 2024
   </li>
 
@@ -28,6 +31,8 @@ weight = 20
 ### International Conference (Poster)
 
 <ol reversed>
+  <li> Horibe, K. and Suzuki, K., "Agency at the Interface: Distinguishing Teleological from Structural Self-Organization via Internal Coarse-Graining and Downward Causation", <br><a href="https://theassc.org/assc-29/">29th Annual Meeting of the Association for the Scientific Study of Consciousness (ASSC 29)</a>, P2-072, Santiago, Chile. July. 2026</li>
+
   <li> Horibe, K. and Yoshida, N., “Emergence of Implicit World Models from Mortal Agents””，<br><a href="https://imol-workshop.github.io/">The Intrinsically Motivated Open-ended Learning workshop at NeurIPS 2024</a>, Vancouver, Canada. December. 2024</li>
   <li> Horibe, K., “Toward the Biology of Cognition: Organizing the Relationship between Autopoiesis and Agency”，<br><a href="https://sites.google.com/view/awareandalive">Aware and Alive (ASSC27 Satellite Symposium)</a>, Sapporo, Japan. July. 2024</li>
   <li> Horibe, K., Ban,M., and Suzuki, K., “Investigating the effects of chaotic aperiodicity on flicker light-triggered hallucinatory phenomena”，<br><a href="https://assc27.net/">Association for the Scientific Study of Consciousness</a>, Tokyo, Japan. July. 2024</li>
@@ -49,6 +54,8 @@ weight = 20
 ### 国内会議　(口頭発表)
 
 <ol reversed>
+  <li>堀部和也，阿部真人，江崎貴裕，ピーター・ロメロ，豊川航，
+    "大規模言語モデルエージェント間の社会的学習における文脈依存的パラメータ調整と相転移的振る舞い"，<br><a href="https://www.ai-gakkai.or.jp/jsai2026/">2026年度 人工知能学会全国大会（第40回）</a>，2I1-OS-49-04，群馬（高崎），2026年6月</li>
   <li>堀部和也，廣中謙一，松下勝義，藤本仰一，  
     "生物表面上での進行波による新奇な信号伝搬の様式：大脳皮質を題材として",<br><a href="https://tbmaxv.wixsite.com/home">京都大学数理解析研究所研究集会「第15回生物数学の理論とその応用」</a>，京都，2018年9月</li>
   <li>堀部和也，廣中謙一，松下勝義，藤本仰一，  
@@ -117,6 +124,7 @@ weight = 20
 ### シンポジウムオーガナイズ
 
 <ol reversed>
+  <li>"Agentic and Generative AI as Artificial Life: Complexity, Safety, and Security in Ecologies of Autonomous Systems" (workshop, co-organizer), <br><a href="https://www.nichele.eu/ALIFE-Agentic/">ALIFE 2026</a>，Waterloo, Canada，Aug. 2026</li>
   <li>"Evolution, Criticality and Creativity in Collective Intelligence", <br><a href="https://sites.google.com/view/eccci/home">Artificial Life 2024</a>，Copenhagen，July, 2024</li>
   <li>"大規模・高品質な生成AI時代における人工生命と人工意識", <br><a href="https://www.ai-gakkai.or.jp/jsai2024/os#os-30">日本人工知能学会2024</a>，熊本，2024年06月</li>
   <li>"数理生物学の生命観", <br><a href="https://sites.google.com/view/jsmb2019conference/%E3%83%9B%E3%83%BC%E3%83%A0?authuser=0">日本数理生物学会第29回大会</a>，東京，2019年09月15日</li>
