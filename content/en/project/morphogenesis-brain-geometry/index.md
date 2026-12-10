@@ -3,6 +3,7 @@ title: "Morphogenesis and the geometry of the brain"
 summary: "How the shape of living surfaces, such as the folded cerebral cortex, shapes the waves and connections they carry (PhD research and follow-ups)."
 tags: ["Morphogenesis", "Pattern dynamics", "Brain"]
 date: "2026-12-01"
+weight: 5
 external_link: ""
 image:
   caption: ""

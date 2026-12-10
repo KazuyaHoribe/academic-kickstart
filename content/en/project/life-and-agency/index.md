@@ -3,6 +3,7 @@ title: "Theory of life-likeness and agency"
 summary: "What makes a system an agent with its own goals? Theory and simulation from artificial life and theoretical biology."
 tags: ["Artificial life", "Agency", "Theoretical biology"]
 date: "2026-12-03"
+weight: 3
 external_link: ""
 image:
   caption: ""

@@ -3,6 +3,7 @@ title: "Rule-making in self-amending LLM societies"
 summary: "Artificial societies of LLM agents that vote on changing their own rules, as a testbed for collective adaptation."
 tags: ["LLM agents", "Collective decision-making", "Rule-making"]
 date: "2026-12-04"
+weight: 2
 external_link: ""
 image:
   caption: ""

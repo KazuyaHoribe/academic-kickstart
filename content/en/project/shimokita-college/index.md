@@ -3,6 +3,7 @@ title: "Co-evolution of individuals and rules in a residential community"
 summary: "Fieldwork at Shimokita College, a residential learning community in Tokyo, on how individual change and community rules shape each other."
 tags: ["Community", "Fieldwork", "Human-robot interaction"]
 date: "2026-12-02"
+weight: 4
 external_link: ""
 image:
   caption: ""

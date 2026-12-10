@@ -3,6 +3,7 @@ title: "生命らしさとエージェンシーの理論"
 summary: "系が「自分の目的をもつ主体」であるとはどういうことか。人工生命と理論生物学の理論とシミュレーションで調べています。"
 tags: ["Artificial life", "Agency", "Theoretical biology"]
 date: "2026-12-03"
+weight: 3
 external_link: ""
 image:
   caption: ""

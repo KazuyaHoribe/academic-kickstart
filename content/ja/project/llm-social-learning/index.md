@@ -3,6 +3,7 @@ title: "LLMエージェントの社会的学習と協力"
 summary: "大規模言語モデル（LLM）エージェントが他者からどう学び、協力をどう保つのかを、人間の行動科学の課題で調べています。"
 tags: ["LLM agents", "Social learning", "Cooperation"]
 date: "2026-12-05"
+weight: 1
 external_link: ""
 image:
   caption: ""

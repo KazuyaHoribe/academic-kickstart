@@ -3,6 +3,7 @@ title: "Social learning and cooperation in LLM agents"
 summary: "How large language model agents learn from others and sustain cooperation, studied with tasks from human behavioural science."
 tags: ["LLM agents", "Social learning", "Cooperation"]
 date: "2026-12-05"
+weight: 1
 external_link: ""
 image:
   caption: ""

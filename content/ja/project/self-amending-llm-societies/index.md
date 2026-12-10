@@ -3,6 +3,7 @@ title: "自己修正するLLM社会とルールづくり"
 summary: "自分たちのルールを投票で書き換える LLM エージェントの人工社会を、集団の適応を調べる実験場として使っています。"
 tags: ["LLM agents", "Collective decision-making", "Rule-making"]
 date: "2026-12-04"
+weight: 2
 external_link: ""
 image:
   caption: ""

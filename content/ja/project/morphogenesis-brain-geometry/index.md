@@ -3,6 +3,7 @@ title: "形づくりと脳の幾何学"
 summary: "折りたたまれた大脳皮質のような生き物の曲面の形が、その上を伝わる波やつながりをどう決めるのかを調べてきました（博士課程の研究とその発展）。"
 tags: ["Morphogenesis", "Pattern dynamics", "Brain"]
 date: "2026-12-01"
+weight: 5
 external_link: ""
 image:
   caption: ""

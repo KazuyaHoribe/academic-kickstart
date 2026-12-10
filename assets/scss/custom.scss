@@ -39,3 +39,9 @@ body.dark .home-section h3 {
 .home-section strong {
   font-weight: 600;
 }
+
+// Project pages: the theme always prints a date; ours are only used for ordering, so hide it.
+.article-project .article-metadata .article-date,
+.article-project .article-metadata .middot-divider:first-of-type {
+  display: none;
+}

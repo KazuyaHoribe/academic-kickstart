@@ -3,6 +3,7 @@ title: "共同生活コミュニティにおける個人とルールの共進化
 summary: "東京の居住型学習コミュニティ「シモキタカレッジ」でのフィールドワークから、個人の変化とコミュニティのルールが互いにどう形づくり合うのかを調べています。"
 tags: ["Community", "Fieldwork", "Human-robot interaction"]
 date: "2026-12-02"
+weight: 4
 external_link: ""
 image:
   caption: ""
