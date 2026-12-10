@@ -37,8 +37,26 @@ exclude_selected = false
 +++
 
 (see also [Google Citation](https://scholar.google.co.jp/citations?user=0G8tetsAAAAJ&hl=en) and [ResearchGate](https://www.researchgate.net/profile/Kazuya_Horibe))
+### Preprints
+<ol reversed>
+  <li>Romero, P., Li, H., Save, H., Sun, L., Tidler, Z. R., Horibe, K., Watson, J., Romero-Alvarado, D., Mason-Williams, I., Martínez-Plumed, F., & Hernández-Orallo, J., "A Battery for AI Propensity Measurement: Rubrics, Synthetic Item Banks, and Annotations", <br><a href="https://arxiv.org/abs/2610.34614">arXiv:2610.34614</a> (2026)
+  </li>
+
+  <li>Horibe, K., Itao, K., & Toyokawa, W., "Emergence of Reputation-Based Cooperation in LLM Agents", <br><a href="https://arxiv.org/abs/2608.04507">arXiv:2608.04507</a> (2026)
+  </li>
+
+  <li>Horibe, K., Hatakeyama, M., Masumoto, G., Hashimoto, T., & Romero, P., "Scale-Dependent Collective Adaptation in Self-Amending LLM Societies: A Cross-Family Study of Emergent Governance", <br><a href="https://arxiv.org/abs/2605.17510">arXiv:2605.17510</a> (2026)
+  </li>
+
+  <li>Horibe, K. and Suzuki, K., "Agency at the Interface: Distinguishing Teleological from Structural Self-Organization via Internal Coarse-Graining and Downward Causation", <br><a href="https://arxiv.org/abs/2512.06771">arXiv:2512.06771</a> (2025)
+  </li>
+</ol>
+
 ### Journal papers (Refereed)
 <ol reversed>
+
+  <li>森隆太郎, 原田憲旺, 水野晋之介, 大西直, 堀口維里優, 坂本航太郎, 堀部和也, 小島武, 松尾豊, 岩澤有祐, 「大規模言語モデル時代の社会シミュレーション：「再現」と「理解」の目的別に見る研究動向」, <br><a href="https://doi.org/10.1527/tjsai.41-4_AN40-G">人工知能学会論文誌, 41(4), AN40-G_1-11.</a> (2026)
+  </li>
   <li>Nakata, Y., Ban, M., Yamaki, R., Horibe, K., Takahashi, H., & Ishiguro, H., "Exploring the eating experience of a pneumatically-driven edible robot: Perception, taste, and texture. ", <br><a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0296697"> Plos one, 19(2), e0296697.</a> (2024)
   </li>
 
@@ -60,10 +78,19 @@ exclude_selected = false
 
 ### International Conferences (Refereed)
 <ol reversed>
+  <li>Horibe, K. and Suzuki, D. G., "Evolvable Chemotons: Toward the Integration of Autonomy and Evolution", <br><a href="https://arxiv.org/abs/2510.14282">Late-breaking abstract, ALIFE 2025</a> (2025)
+  </li>
+
+  <li>Horibe, K., Horii, T., & Suzuki, K., "Collective Phase Dynamics in an Active Inference Swarm Oscillator", <br><a href="https://doi.org/10.1162/isal.a.902">In Artificial Life Conference Proceedings 37 (Vol. 2025, No. 1, p. 74).</a> (2025)
+  </li>
+
+  <li>Horibe, K., "Evolvability in Rule-Making: A Self-Amendment Game Among LLM Agents", <br><a href="https://doi.org/10.1145/3712255.3734367">In Proceedings of the Genetic and Evolutionary Computation Conference Companion (GECCO '25 Companion), pp. 2127-2137.</a> (2025)
+  </li>
+
   <li> Horibe, K. and Yoshida, N., “Emergence of Implicit World Models from Mortal Agents””，<br><a href="https://arxiv.org/abs/2411.12304">The Intrinsically Motivated Open-ended Learning workshop at NeurIPS 2024</a> (2024)
   </li>
 
-  <li>Sato, M., Minato, T., Funayama, T., Sumioka, H., Sakai, K., Mikata, R., Ishiguro, H., Horibe, K., Kikuchi, A., & Sakuma, K.,"EAnalysis of heart-to-heart communication with robot using transfer entropy. ", <br><a href="https://ieeexplore.ieee.org/abstract/document/10731462">In In 2024 33rd IEEE International Conference on Robot and Human Interactive Communication (ROMAN) (pp. 75-82). IEEE.</a> (2024)
+  <li>Sato, M., Minato, T., Funayama, T., Sumioka, H., Sakai, K., Mikata, R., Ishiguro, H., Horibe, K., Kikuchi, A., & Sakuma, K.,"Analysis of heart-to-heart communication with robot using transfer entropy. ", <br><a href="https://ieeexplore.ieee.org/abstract/document/10731462">In In 2024 33rd IEEE International Conference on Robot and Human Interactive Communication (ROMAN) (pp. 75-82). IEEE.</a> (2024)
   </li>
 
   <li>Horibe, K., Walker, K., & Risi, S. "Regenerating Soft Robots through Neural Cellular Automata", <br><a href="https://arxiv.org/abs/2102.02579">Genetic Programming: 24th European Conference, EuroGP 2021, Held as Part of EvoStar 2021, Virtual Event, April 7--9, 2021, Proceedings, p.36</a> (2021)
@@ -73,3 +100,14 @@ exclude_selected = false
 
 </ol>
 
+### Domestic Conferences
+<ol reversed>
+  <li>堀部和也, 阿部真人, 江崎貴裕, ピーター・ロメロ, 豊川航, 「大規模言語モデルエージェント間の社会的学習における文脈依存的パラメータ調整と相転移的振る舞い」, <br><a href="https://doi.org/10.11517/pjsai.JSAI2026.0_2I1OS4904">第40回人工知能学会全国大会論文集, 2I1-OS-49-04</a> (2026)
+  </li>
+
+  <li>堀部和也, 豊川航, 「大規模言語モデルエージェントによる繰り返し寄付ゲームでの戦略進化」, <br><a href="https://doi.org/10.11517/pjsai.JSAI2025.0_1L3OS3402">第39回人工知能学会全国大会論文集, 1L3-OS-34-02</a> (2025)
+  </li>
+
+  <li>佐藤萌日, 三方瑠祐, 境くりま, 住岡英信, 船山智, 港隆史, 石黒浩, 佐久間海土, 菊池あかね, 堀部和也, 「移動エントロピーを用いたロボットとの非言語インタラクションの解析」, <br>第38回人工知能学会全国大会論文集, 4E3-GS-8-02 (2024)
+  </li>
+</ol>
