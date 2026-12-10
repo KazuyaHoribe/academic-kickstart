@@ -10,7 +10,7 @@ date = "2016-04-20T00:00:00"
  subtitle = ""
 
 # Order that this section will appear in.
-weight = 5
+weight = 90
 [content]
   # Page type to display. E.g. post, talk, or publication.
   page_type = "news"
@@ -74,30 +74,4 @@ weight = 5
 - 2025.03.13-03.15 [Qualia stracture＆Maemuki MS & CHAIN Workshop](https://brainmind.jnns.org/wt2025/)   
 - 2025.03.10-03.12 [Mechanism of Brain and Mind 2025](https://brainmind.jnns.org/wt2025/)   
 
-### 2024 
-- 2024.12.14-12.15 [Intrinsically Motivated Open-ended Learning NeurIPS 2024 in-person Workshop](https://imol-workshop.github.io/)  
-- 2024.11.28-11.29 [RIKEN CBS RETREAT 2024](https://cbs.riken.jp/en/lifeatcbs/retreat.html)  
-- 2024.11.20 [BTCC RETREAT 2024](https://btcc.riken.jp/)  
-- 2024.10.31-11.04 [Qualia Structure Grant Meeting](https://qualia-structure.labby.jp/)  
-- 2024.10.15-10.18 [Bilbao workshop on Goal-Directed Behavior](https://www.bcamath.org/en/news-events/news/bcam-hosted-workshop-theoretical-and-experimental-approaches-goal-directed)  
-- 2024.09.24-09.25 [esse-sense forum 2024 ](https://esse-sense.com/forum2024)  
-- 2024.07.31-08.03 [Meditation Retreat](https://www.facebook.com/photo?fbid=7470607983056563&set=gm.445845188034733&idorvanity=321885527097367)  
-- 2024.07.22-07.25 [ALIFE 2024](https://2024.alife.org/)  
-- 2024.07.08-07.11 [Aware and Alive: ASSC27 Satellite Symposium on Embodied and Phenomenological Perspectives on Consciousness ](https://sites.google.com/view/awareandalive)  
-- 2024.07.02-07.05 [ASSC 2024](https://assc27.net/)  
-- 2024.05.28-05.31 [JSAI2024](https://www.ai-gakkai.or.jp/jsai2024/)   
-
-### 2023  
-- 2023.10.05-10.06 [Shosa: Future Dialogue](http://www.geminoid.jp/projects/shosa/)
-- 2023.07.24-07.28 [ALIFE 2023](https://2023.alife.org/)   
-- 2023.06.06-06.09 [JSAI 2023](https://www.ai-gakkai.or.jp/jsai2023/) 
-- 2023.03.20-03.22 [Annual meeting for Japanese Society of Phycology 2023](http://sourui.org/annual_meeting/JSP_47th/index.html)  
-- 2023.03.18 [Muroto UNESCO Global Geopark](https://www.muroto-geo.jp/) Science Cafe as finial presentation    
-- 2023.03.17 [Annual meeting for Japanese Society of Plant Physiology ](https://jspp.org/en/)  
-- 2023.01.30-02.03 [Winter Workshop on Complex Systems 2023](https://wwcs2023.github.io/)  
-- 2023.01.05-07 [Mechanism of Brain and Mind Winter Workshop 2023](https://brainmind.jnns.org/index.php/en/)  
-
-
-### [~2021]({{< ref "/news/past/index.md" >}})  
-
- <a class="twitter-timeline" data-height="300" data-theme="light" href="https://twitter.com/khoribe3?ref_src=twsrc%5Etfw">Tweets by khoribe3</a> <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+### [Earlier]({{< ref "/news/past/index.md" >}})
