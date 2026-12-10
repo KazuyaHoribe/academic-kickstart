@@ -1,0 +1,41 @@
+// Site-level overrides for readability (spec: docs/superpowers/specs/2026-12-10-homepage-readability-research-design.md).
+// Contrast checked with scripts/check_contrast.py:
+//   light  #303f9f on #fff 9.0 / on #f7f7f7 8.4
+//   dark   #9fa8ff on #282a36 6.5 / on #23252f 6.9
+
+$link-light: #303f9f;
+$link-dark: #9fa8ff;
+
+a,
+.home-section a:not(.btn) {
+  color: $link-light;
+}
+
+.home-section a:not(.btn):hover {
+  text-decoration: underline;
+}
+
+body.dark a:not(.btn),
+body.dark .home-section a:not(.btn),
+body.dark .card h4 a {
+  color: $link-dark;
+}
+
+// Section sub-headings in custom widgets: use body text colour instead of grey.
+.home-section h3 {
+  color: #212529;
+}
+
+body.dark .home-section h3 {
+  color: #f8f8f2;
+}
+
+// Breathing room between list entries (publications, presentations, news).
+.home-section ol li,
+.home-section ul li {
+  margin-bottom: 0.6rem;
+}
+
+.home-section strong {
+  font-weight: 600;
+}
