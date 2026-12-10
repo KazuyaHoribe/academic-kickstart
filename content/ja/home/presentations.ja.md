@@ -106,13 +106,13 @@ weight = 20
    日本数理生物学会第26回大会</a>，P-46，福岡，2016年9月</li>
   <li>永田智大，米田涼平，堀部和也，石原加奈子，小手石泰康，平大輔，野尻正樹，  
    "<strong>銅含有亜硝酸還元酵素と電子供与体間の酸化還元平衡と電子移動反応</strong>"， <br><a href="https://confit.atlas.jp/guide/organizer/jbs/events">
-   日本生化学学会第87回大会</a>，2P-193，2014年10月/li>
+   日本生化学学会第87回大会</a>，2P-193，2014年10月</li>
 </ol>
 
 ### 公開セミナー
 
 <ol reversed>
-  <li>"Long association fibers emerge from minimizing connectivity on the geometry of the human fetal brain" <br><a href="https://www.neuroconnlab.org/"> Cognitive Neuroanatomy Lab</a>, Labseiminar, Online，14th Jun. 2022</li>
+  <li>"<strong>Long association fibers emerge from minimizing connectivity on the geometry of the human fetal brain</strong>" <br><a href="https://www.neuroconnlab.org/"> Cognitive Neuroanatomy Lab</a>, Labseiminar, Online，14th Jun. 2022</li>
   <li>"<strong>Surface geometry-induced splitting of traveling wave</strong>" 数理科学セミナー，北海道大学，2018年11月21日</li>
   <li>"<strong>How surface geometry controls neuronal signal propagation on cerebral cortex</strong>"<br><a href="https://groups.oist.jp/cnru"> Tani Lab</a>. セミナー，OIST，2018年10月15日</li>
   <li>"<strong>チューリングの夢：生物の形づくりの数理</strong>"<br><a href="https://www.kokuchpro.com/event/6a3a52de2279c7d0f1dbcec791a4faeb/">学生力学系の会</a>，京都大学，2018年10月13日</li>

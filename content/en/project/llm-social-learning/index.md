@@ -15,7 +15,7 @@ AI agents are entering social environments faster than we can characterise their
 
 We place LLM agents in a multi-armed bandit task with environmental change, the same paradigm used to study human social learning (Toyokawa, Whalen & Laland, 2019), and fit reinforcement-learning models to their choices. The agents' social learning strategies shift with their memory system, group size and opponents.
 
-A second line studies cooperation. In an indirect-reciprocity donation game where strategies are natural-language prompts that evolve by cultural transmission, robustness to free-rider invasion varies by more than an order of magnitude across LLM backends. It is predicted by how strictly agents exclude defectors (an Image Scoring-like mechanism), not by adherence to the Leading-Eight norms.
+A second line studies cooperation. In an indirect-reciprocity donation game where strategies are natural-language prompts that evolve by cultural transmission, robustness to free-rider invasion varies by more than an order of magnitude across LLM backends. It is predicted by how strictly agents exclude defectors (an Image Scoring-like mechanism), not by adherence to the Leading-Eight L1 norm.
 
 ### Related work
 

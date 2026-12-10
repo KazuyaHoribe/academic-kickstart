@@ -11,9 +11,9 @@ image:
   preview_only: false
 ---
 
-When individuals change, do the rules of their community change too? Since April 2024 I have lived at Shimokita College, a residential learning community of about 120 residents from high-school students to working adults, as a researcher and college tutor. There I study the co-evolution of individuals and community norms.
+When individuals change, do the rules of their community change too? Since April 2024 I have lived at Shimokita College, a residential learning community of about 120 residents from high-school students to working adults, for fieldwork, and I serve as a college tutor. There I study the co-evolution of individuals and community norms.
 
-The study combines questionnaires (personality and community attachment, at move-in and after three months) with photo-elicitation interviews during and after residence. In the first analysis of high-school students in a three-month boarding programme, we found several patterns of personal change and proposed the idea of an irreversible change in framing. Planned work adds regular surveys, analysis of communication patterns on the community's chat platform, and an experiment that introduces a dialogue robot into the community, in cooperation with Osaka University.
+The study combines questionnaires (personality and community attachment, at move-in and after three months) with photo-elicitation interviews during and after residence. In the first analysis of high-school students in a three-month boarding programme, we found several patterns of personal change and proposed the idea of an irreversible change in framing. Planned work adds regular surveys, analysis of communication patterns on the community's Slack, and an experiment introducing a communication robot into the community. The college also took part in a dialogue-robot experiment run by Osaka University (March–May 2026).
 
 ### Related work
 

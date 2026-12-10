@@ -1,3 +1,8 @@
+---
+title: "過去の記録"
+date: "2026-12-10"
+---
+
 ### 2024
 - 2024.12.14-12.15 [Intrinsically Motivated Open-ended Learning NeurIPS 2024 in-person Workshop](https://imol-workshop.github.io/)  
 - 2024.11.28-11.29 [RIKEN CBS RETREAT 2024](https://cbs.riken.jp/en/lifeatcbs/retreat.html)  

@@ -11,9 +11,9 @@ image:
   preview_only: false
 ---
 
-Living surfaces are curved, and their geometry is not just a container for what happens on them. In my doctoral research I showed that curvature alone can split an excitable travelling wave, changing its topology, and applied this to signal propagation on the folded cerebral cortex.
+Living surfaces are curved, and their geometry is not just a container for what happens on them. In my doctoral research I showed that surface curvature can split an excitable travelling wave, changing its topology, and applied this to signal propagation on the folded cerebral cortex.
 
-Following this geometric view, we proposed that long association fibres in the human fetal cortex are arranged along shortest paths (geodesics) on the cortical surface. Related work includes cell migration driven by adhesion polarity, and damage recovery and regeneration in evolving soft robots using differentiable programming and neural cellular automata.
+Following this geometric view, we proposed that long association fibres in the human fetal cortex are arranged along shortest paths (geodesics) on the cortical surface. Related work includes cell motion alignment as a polarity memory effect, and damage recovery and regeneration in evolving soft robots using differentiable programming and neural cellular automata.
 
 ### Related work
 
