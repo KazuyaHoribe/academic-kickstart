@@ -37,6 +37,9 @@ Best performance in Honors Seminar for presentation of "Structure and function o
 
 
 ### Grant
+- April, 2026
+[Tateisi Science and Technology Foundation, Research Grant (A): Bottom-up AI alignment that implements intrinsic motivation in LLMs](https://www.tateisi-f.org/research/) 2,951,000JPY
+
 - April, 2024
 [Grant-in-Aid for Transformative Research Areas (B):Quantitative analysis and theory development of morphological plasticity of multicellular algae in the field environment](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PLANNED-24H00858/) 39,130,000JPY
 

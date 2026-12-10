@@ -35,6 +35,9 @@ weight = 40
 
 
 ### Grant
+- April, 2026
+[立石科学技術振興財団 研究助成(A)：LLMに内的動機を実装するボトムアップ型AIアラインメント](https://www.tateisi-f.org/research/) 2,951,000JPY
+
 - April, 2024
 [学術変革領域研究(B)(分担):野外環境における多細胞藻類の形態的可塑性の定量解析と理論構築](https://kaken.nii.ac.jp/ja/grant/KAKENHI-PLANNED-24H00858/) 39,130,000JPY
 
